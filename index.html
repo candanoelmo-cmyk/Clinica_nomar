@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Clínica NOMAR</title>
+<link rel="stylesheet" href="estilo.css">
+<style>
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>🏥 Clínica NOMAR</h1>
+<p>Sistema de Gestão Clínica</p>
+
+<button onclick="alternarTema()">
+Tema Claro/Escuro
+</button>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Login</h2>
+
+<input type="text" id="user" placeholder="Utilizador">
+
+<input type="password" id="senha" placeholder="Senha">
+
+<button onclick="login()">
+Entrar
+</button>
+
+<p id="loginMsg"></p>
+
+</div>
+
+<div class="card">
+
+<h2>Dashboard</h2>
+
+<div class="dashboard">
+
+<div class="card">
+Consultas
+<div class="contador" id="totalConsultas">0</div>
+</div>
+
+<div class="card">
+Pacientes
+<div class="contador" id="totalPacientes">0</div>
+</div>
+
+<div class="card">
+Médicos
+<div class="contador">5</div>
+</div>
+
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Marcação de Consulta</h2>
+
+<input type="text" id="nome" placeholder="Nome">
+
+<input type="text" id="telefone" placeholder="Telefone">
+
+<select id="especialidade">
+
+<option>Clínica Geral</option>
+<option>Cardiologia</option>
+<option>Pediatria</option>
+<option>Ginecologia</option>
+<option>Ortopedia</option>
+
+</select>
+
+<input type="date" id="data">
+
+<input type="time" id="hora">
+
+<button onclick="marcarConsulta()">
+Marcar Consulta
+</button>
+
+<div id="confirmacao"></div>
+
+</div>
+
+<div class="card">
+
+<h2>Pesquisar Paciente</h2>
+
+<input type="text" id="pesquisaPaciente">
+
+<button onclick="pesquisarPaciente()">
+Pesquisar
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Histórico de Consultas</h2>
+
+<button onclick="verHistorico()">
+Ver Histórico
+</button>
+
+<div id="historico"></div>
+
+</div>
+
+<div class="card">
+
+<h2>Cancelar Consulta</h2>
+
+<input type="text"
+id="cancelarProtocolo"
+placeholder="Protocolo">
+
+<button onclick="cancelarConsulta()">
+Cancelar
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Resultados de Exames</h2>
+
+<input type="text"
+placeholder="Código do Exame">
+
+<button>
+Consultar Resultado
+</button>
+
+</div>
+
+<div class="card">
+
+<h2>Chat de Apoio</h2>
+
+<textarea placeholder="Digite sua mensagem"></textarea>
+
+<button>
+Enviar
+</button>
+
+</div>
+
+</div>
+<section id="contacto">
+
+<div class="card">
+
+<h2>Contactos</h2>
+
+<p>📍 Luanda - Angola</p>
+
+<p>📞 +244 999 999 999</p>
+
+<p>✉️ contacto@nomarclinica.ao</p>
+
+<p>🕒 Atendimento 24 Horas</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>
+© 2026 Clínica NOMAR |
+Saúde e Bem-Estar para Todos
+</p>
+
+</footer>
+
+<script src="script.js">
+
+
+</script>
+
+</body>
+</html>
